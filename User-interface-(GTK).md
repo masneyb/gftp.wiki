@@ -1,0 +1,1 @@
+![](https://i.ibb.co/yNnhh9J/gftp-main-window.png)
