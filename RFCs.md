@@ -1,3 +1,5 @@
+## FTP
+
 ### File Transfer Protocol (FTP)
 - https://datatracker.ietf.org/doc/html/rfc959
 
@@ -11,16 +13,30 @@
 - https://datatracker.ietf.org/doc/html/rfc3659
 
 ### FTP Extensions for IPv6 and NATs
-- <https://www.ietf.org/rfc/rfc2428.txt>
+- https://datatracker.ietf.org/doc/html/rfc2428
 
 ### Securing FTP with TLS
-- <https://tools.ietf.org/html/draft-murray-auth-ftp-ssl-09>
+- https://datatracker.ietf.org/doc/html/rfc4217
 
-### The TLS Protocol v1.0
-- <https://www.ietf.org/rfc/rfc2246.txt>
 
-### SSH File Transfer Protocol
-- <https://tools.ietf.org/html/draft-ietf-secsh-filexfer-04>
+## SFTP
+- https://www.sftp.net/specification
+- v3 https://tools.ietf.org/html/draft-ietf-secsh-filexfer-02
+- v4 https://tools.ietf.org/html/draft-ietf-secsh-filexfer-04
+- v5 https://tools.ietf.org/html/draft-ietf-secsh-filexfer-05
+- v6 https://tools.ietf.org/html/draft-ietf-secsh-filexfer-13
+- openSSH http://cvsweb.openbsd.org/cgi-bin/cvsweb/~checkout~/src/usr.bin/ssh/PROTOCOL
+- extensions https://tools.ietf.org/html/draft-ietf-secsh-filexfer-extensions-00
 
-### Hypertext Transfer Protocol -- HTTP/1.1 1999
+
+## HTTP
+
+### HTTP/1.1 1999
 - <https://tools.ietf.org/html/rfc2616>
+
+
+## TLS
+
+- 1.0 https://www.ietf.org/rfc/rfc2246.txt
+- 1.2 https://datatracker.ietf.org/doc/html/rfc5246
+- 1.3 https://datatracker.ietf.org/doc/html/rfc8446
